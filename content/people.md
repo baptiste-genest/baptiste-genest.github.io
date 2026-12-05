@@ -86,3 +86,10 @@ A non-ordered and non-exhaustive list of papers that made me go "wow" or motivat
 - [Notions of optimal transport and how to implement them in a computer](https://arxiv.org/pdf/1710.02634) Lévy et al.
 - [Convolutional Wasserstein Barycenters](https://people.csail.mit.edu/jsolomon/assets/convolutional_w2.compressed.pdf) Solomon et al. (The figures in it almost single-handedly made me want to discover and learn Optimal Transport!)
 - [Generation of tubular and membranous shape textures with curvature functionals](https://arxiv.org/pdf/2103.04856) Anna Song
+
+---
+
+<figure style="text-align:center; margin-top:2em;">
+<img src="../papi.jpg" style="display:block; margin-left: auto; margin-right: auto; max-width:100%;" alt="Papi" />
+<figcaption><em>Merci pour tout mon papi</em></figcaption>
+</figure>
