@@ -51,6 +51,7 @@ function copyBib(bib) {
 </details>
 <a class="button-4" href="https://pythonot.github.io/master/auto_examples/plot_bsp_ot.html">POT</a>
 <a class="button-4" href="https://www.youtube.com/watch?v=afhEaVF7rZY">Talk</a>
+<a class="button-4" href="../slides/bsp-ot.html">Slides</a>
 <a class="button-4" href="https://www.replicabilitystamp.org/#https-github-com-baptiste-genest-bsp-ot">Replicability Stamp</a>
 <a class="button-4" href="https://www.ins2i.cnrs.fr/fr/cnrsinfo/transport-optimal-une-methode-simple-et-efficace-pour-des-problemes-de-grande-taille">News</a>
 </div>
