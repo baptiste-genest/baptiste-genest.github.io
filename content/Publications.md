@@ -24,6 +24,7 @@ function copyBib(bib) {
 <a class="button-4" href="../papers/gpgp_supp.pdf">Supplementary</a>
 <a class="button-4" href="https://github.com/baptiste-genest/GPGP">Code</a>
 <a class="button-4" href="https://youtu.be/VDYJNmetMyE">Talk</a>
+<a class="button-4" href="../slides/GPGP.html">Slides</a>
 <a class="button-4" href="https://blog.siggraph.org/2026/05/beyond-deterministic-surfaces-uncertainty-aware-geometry-processing.html/">News</a>
 </div>
 
