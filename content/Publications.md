@@ -68,6 +68,7 @@ function copyBib(bib) {
 <a class="button-4" href="../papers/implicit_uvs.pdf">Paper</a>
 <a class="button-4" href="../papers/implicit_uvs_supp.pdf">Supplementary</a>
 <a class="button-4" href="https://www.youtube.com/watch?v=CxpEMMbf5UM"> Talk </a>
+<a class="button-4" href="../slides/implicit_uvs.html">Slides</a>
 <details class="button-4-dropdown">
 <summary class="button-4">Code</summary>
 <div class="button-4-dropdown-menu">
